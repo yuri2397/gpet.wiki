@@ -1,0 +1,2 @@
+# GPET ( gestion des paiements et des emploi du temps )
+GPET est un application développée par des étudiants de l'université des Thiès. Ce projet est initié par le professeur Mouhamadou Thiam qui est le vice directeur de l'UFR SET (science et technologie) au moment que j'écris ces lignes.
